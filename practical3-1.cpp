@@ -3,6 +3,7 @@
 using namespace std;
 main()
 {
+    
     cout<<"********************************************************"<<endl;
     cout<<setw(40)<<"STUDENT RECORD MANAGEMENT SYSTEM"<<endl;
     cout<<"********************************************************"<<endl<<endl;
@@ -21,6 +22,7 @@ main()
     cout<<"\n--------------------------------------"<<endl;
     cout<<"Student Registration"<<endl;
     cout<<"---------------------------------------"<<endl<<endl;
+    // enter the student inforation
   cout<<left<<setw(25)<<"Enter Enrollment Number "<<" : ";
   cin>>E;
   cin.ignore();
@@ -35,6 +37,7 @@ main()
   cout<<"\n------------------------------------------"<<endl;
   cout<<"Academic Information"<<endl;
   cout<<"-------------------------------------------"<<endl<<endl;
+    // entered the marks
   cout<<left<<setw(34)<<"Enter Mathematics Marks "<<" : ";
   cin>>MA;
   cout<<left<<setw(34)<<"Enter Physics Marks "<<" : ";
@@ -47,6 +50,7 @@ main()
   cout<<"\n----------------------------------------"<<endl;
   cout<<"Academic Summary"<<endl;
   cout<<"------------------------------------------"<<endl<<endl;
+    // result calculated
   cout<<left<<setw(14)<<"Total Marks"<<" : "<<T<<endl;
   cout<<left<<setw(14)<<"Average"<<" : "<<A<<endl;
   cout<<left<<setw(14)<<"Percentage"<<" : "<<PER<<"%"<<endl<<endl;
@@ -54,6 +58,7 @@ main()
   cout<<"\n----------------------------------------"<<endl;
   cout<<"Student Information"<<endl;
   cout<<"-----------------------------------------"<<endl<<endl;
+    // displaying the information
   cout<<left<<setw(26)<<"Enter Enrollment Number "<<" : "<<E<<endl;
   cout<<left<<setw(26)<<"Enter Student Name "<<" : "<<N<<endl;
   cout<<left<<setw(26)<<"Enter Branch "<<" : "<<endl;
