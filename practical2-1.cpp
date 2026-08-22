@@ -2,7 +2,8 @@
 #include<iomanip>
 using namespace std;
 main()
-{
+{ 
+    //input the student information 
     cout<<"********************************************************"<<endl;
     cout<<setw(40)<<"STUDENT RECORD MANAGEMENT SYSTEM"<<endl;
     cout<<"********************************************************"<<endl<<endl;
@@ -22,6 +23,7 @@ main()
   cin>>S;
   cout<<"Enter Mobile Number :";
   cin>>M;
+    //displaying the student information
   cout<<"\n---------------------------------------"<<endl;
   cout<<"Student Information"<<endl;
   cout<<"-----------------------------------------"<<endl<<endl;
