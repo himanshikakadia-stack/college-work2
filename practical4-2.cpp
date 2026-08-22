@@ -3,6 +3,7 @@
 using namespace std;
 int main()
 {
+    //
     cout<<"**************************************************"<<endl;
     cout<<setw(40)<<"STUDENT RECORD MANAGEMENT SYSTEM"<<endl;
     cout<<"**************************************************"<<endl<<endl<<endl;
@@ -15,12 +16,15 @@ int main()
     int Total;
     float Average;
     float Percentage;
+    // enter the marks
     cout<<"marks of 1 subject  = ";
     cin>>Marks1;
     cout<<"marks of 2 subject = ";
     cin>>Marks2;
     cout<<"marks of 3 subject = ";
     cin>>Marks3;
+    
+    // condition
 
     if (Marks1<0||Marks1>100||Marks2<0||Marks2>100||Marks3<0||Marks3>100)
     {
@@ -35,6 +39,7 @@ int main()
     cout<<"Total Marks = "<<Total<<endl;
     cout<<"Average = "<<Average<<endl;
     cout<<"Percentage = "<<Percentage<<"%"<<endl;
+    // displaying result , grade , performance
 
     cout<<"--------------------------------------------------"<<endl;
     cout<<right<<setw(30)<<"Academic Result"<<endl;
