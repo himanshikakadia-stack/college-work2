@@ -3,6 +3,7 @@
 using namespace std;
 int main()
 {
+    // switch case
     cout<<"**************************************************"<<endl;
     cout<<setw(40)<<"STUDENT RECORD MANAGEMENT SYSTEM"<<endl;
     cout<<"**************************************************"<<endl<<endl<<endl;
@@ -23,6 +24,7 @@ int main()
     Q :cout<<"\n 1.Register New Student\n 2.Display Student Record\n 3.Enter Student Marks\n 4.Display Academic Result\n 5.Exit"<<endl<<endl;
      cout<<"Enter Your Choice = ";
      cin>>z;
+    // condition for z
     if(z<1||z>5)
     {
       cout<<"\n\nError: invalid choice"<<endl<<endl;
@@ -36,7 +38,7 @@ int main()
     switch(z)
     {
 
-
+    // case 1
     case 1:
         cout<<"\n--------------------------------------"<<endl;
         cout<<"Student Registration"<<endl;
@@ -56,6 +58,7 @@ int main()
         cout<<"----------------------------------------";
         goto Q;
         break;
+        // case 2
     case 2:
         cout<<"\n----------------------------------------"<<endl;
   cout<<"Student Information"<<endl;
@@ -68,6 +71,7 @@ int main()
   cout<<"-----------------------------------------";
   goto Q;
   break;
+        // case 3
     case 3:
         cout<<"\n------------------------------------------"<<endl;
   cout<<"Enter Your Marks"<<endl;
@@ -82,6 +86,7 @@ int main()
   cout<<"-----------------------------------------";
   goto Q;
   break;
+        // case 4
     case 4:
         cout<<"\n----------------------------------------"<<endl;
   cout<<"Academic Result"<<endl;
@@ -139,7 +144,7 @@ int main()
 
 
         }
-
+        // case 5
     case 5:
 
         cout<<" THANK YOUU.......";
