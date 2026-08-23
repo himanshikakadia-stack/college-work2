@@ -3,8 +3,8 @@
 using namespace std;
 int main()
 {
-    // pyramid
-    // full number pyramid
+    // right half number triangle
+    
     int i;
     int j;
     int n;
