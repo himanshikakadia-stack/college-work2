@@ -3,6 +3,8 @@
 using namespace std;
 int main()
 {
+    // pyramid
+    // full number pyramid
     int i;
     int j;
     int n;
