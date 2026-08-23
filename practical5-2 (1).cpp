@@ -15,7 +15,7 @@ int main()
      n=20;
 
 
-
+// entering the student information
 
     cout<<"**************************************************"<<endl;
     cout<<setw(40)<<"STUDENT RECORD MANAGEMENT SYSTEM"<<endl;
@@ -39,10 +39,11 @@ int main()
 
 
 
-
+ 
         cout<<left<<setw(25)<<"Register Another Student ? (Y/N)"<<" : ";
         cin>>A;
         cout<<"---------------------------------------------"<<endl<<endl;
+    // if else statement 
 
   while (A=='Y')
 
