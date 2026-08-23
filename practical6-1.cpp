@@ -5,7 +5,7 @@ using namespace std;
 int main()
 
 {
-    // ID array is used
+    // 1D array is used
     cout<<"*******************************************************"<<endl;
     cout<<right<<setw(40)<<"SPORTS EVENT SCORE ANALYSIS"<<endl;
     cout<<"*******************************************************"<<endl<<endl;
