@@ -21,13 +21,13 @@ for(i=1 ; i<=n ; i++)
         cout<<" ";
     }
     x=1;
-    // for right side of triangle
+    // for right half of triangle
     for(j=n-i+1 ; j<=n ; j++)
     {
         cout<<x;
         x++;
     }
- // for left side of triangle
+ // for left half of triangle
     x=i-1;
     for( j=1 ; j<=i-1 ; j++)
     {
