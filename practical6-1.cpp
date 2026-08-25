@@ -76,7 +76,7 @@ for(i=0 ; i<p ; i++ )
 }
 // calculating avg.
 as = (float)ts/p;
-// diplaying the analysis of the score
+// displaying the analysis of the score
 
 cout<<left<<setw(15)<<"\nTotal Score"<<" : "<<ts;
 cout<<left<<setw(15)<<"\n Score"<<" : "<<as;
