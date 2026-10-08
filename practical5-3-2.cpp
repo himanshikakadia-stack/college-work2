@@ -18,7 +18,7 @@ int main()
        for(j=1 ; j<=i ; j=j+1)
        {
            X=97;
-           cout<<(char)X;
+           cout<<char('a'+j-1);
             X=X+1;
 
        }
